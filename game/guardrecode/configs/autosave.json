@@ -1,0 +1,2203 @@
+{
+  "Modules": [
+    {
+      "name": "AttackAura",
+      "enabled": false,
+      "key": 82,
+      "settings": {
+        "Ротации": {
+          "currentMode": "LonyGrief",
+          "modeKeys": {
+            "CakeWorld": -1,
+            "LonyGrief": -1,
+            "Snap": -1,
+            "Grim": -1,
+            "Sloth": -1
+          }
+        },
+        "Rotation Speed Yaw": 0.5,
+        "Rotation Speed Pitch": 1.0,
+        "Таргет": {
+          "Игроки": {
+            "enabled": true,
+            "key": -1
+          },
+          "Мобы": {
+            "enabled": true,
+            "key": -1
+          },
+          "Животные": {
+            "enabled": true,
+            "key": -1
+          },
+          "Друзья": {
+            "enabled": true,
+            "key": -1
+          }
+        },
+        "Сортировать по": {
+          "currentMode": "Дистанция",
+          "modeKeys": {
+            "Полезрение": -1,
+            "Дистанция": -1,
+            "Здоровье": -1,
+            "Броня": -1
+          }
+        },
+        "Коррекция": {
+          "currentMode": "Полная",
+          "modeKeys": {
+            "Нет": -1,
+            "Сфокусированная": -1,
+            "Полная": -1,
+            "Свободная": -1
+          }
+        },
+        "Дистанция": 3.05,
+        "Дистанция наводки": 0.3,
+        "Элитра ротация": 64.0,
+        "Отжимать щит": {
+          "enabled": false,
+          "key": -1
+        },
+        "Ломать Щит": {
+          "enabled": false,
+          "key": -1
+        },
+        "Бить через стены": {
+          "enabled": false,
+          "key": -1
+        },
+        "Сейвить": {
+          "enabled": false,
+          "key": -1
+        },
+        "Неудачных хитов": 3.0,
+        "Время паузы (сек)": 4.0,
+        "Бить и есть": {
+          "enabled": false,
+          "key": -1
+        },
+        "Бить через стены RW": {
+          "enabled": false,
+          "key": -1
+        },
+        "Бить критами": {
+          "enabled": true,
+          "key": -1
+        },
+        "Умные криты": {
+          "enabled": true,
+          "key": -1
+        },
+        "Легитный Спринт": {
+          "enabled": true,
+          "key": -1
+        },
+        "Легитный спринт": {
+          "currentMode": "Обычный",
+          "modeKeys": {
+            "Грим+": -1,
+            "Обычный": -1,
+            "Обход CakeWorld": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Elytra Target",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Mode": {
+          "currentMode": "Well/Lony",
+          "modeKeys": {
+            "Well/Lony": -1,
+            "Новый": -1
+          }
+        },
+        "Перелёт": {
+          "enabled": false,
+          "key": -1
+        },
+        "Доп. дистанция": 1.5,
+        "Предикт": {
+          "enabled": true,
+          "key": -1
+        },
+        "Клиент лук": {
+          "enabled": false,
+          "key": -1
+        },
+        "Скорость поворота": 100.0,
+        "Блоки обгона": 2.8,
+        "Обход античита": {
+          "enabled": true,
+          "key": -1
+        },
+        "Hitbox Corner": {
+          "enabled": true,
+          "key": -1
+        },
+        "Attack Distance": 3.0,
+        "Multi Point": {
+          "enabled": false,
+          "key": -1
+        },
+        "MP Speed": 18.0,
+        "MP Mode": {
+          "currentMode": "Mix",
+          "modeKeys": {
+            "Chest": -1,
+            "Stomach": -1,
+            "Legs": -1,
+            "Center": -1,
+            "Head": -1,
+            "Left": -1,
+            "Right": -1,
+            "Feet": -1,
+            "Random": -1,
+            "Neck": -1,
+            "Mix": -1,
+            "Body": -1,
+            "Full Body": -1
+          }
+        },
+        "MP Min Height": 0.2,
+        "MP Max Height": 0.8,
+        "MP Range": 0.95,
+        "MP Randomness": 0.16,
+        "Smooth Transition": {
+          "enabled": false,
+          "key": -1
+        },
+        "Smooth Speed": 0.6,
+        "Dynamic Speed": {
+          "enabled": false,
+          "key": -1
+        },
+        "Speed Variation": 0.5,
+        "Rotation Speed Yaw": 0.4,
+        "Rotation Speed Pitch": 0.5,
+        "Anti Pattern": {
+          "enabled": false,
+          "key": -1
+        },
+        "Pattern Memory": 6.0,
+        "Miss Chance": {
+          "enabled": false,
+          "key": -1
+        },
+        "Miss %": 5.0,
+        "Miss Duration": 100.0,
+        "Micro Jitter": {
+          "enabled": false,
+          "key": -1
+        },
+        "Jitter Amount": 0.35,
+        "Jitter Frequency": 6.0,
+        "Nearby Aim": {
+          "enabled": false,
+          "key": -1
+        },
+        "Nearby Distance": 3.0,
+        "Nearby Offset": 0.6
+      }
+    },
+    {
+      "name": "MinecraftUtil",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Тип": {
+          "Анимации в чате": {
+            "enabled": false,
+            "key": -1
+          },
+          "Улучшенный таб": {
+            "enabled": false,
+            "key": -1
+          },
+          "Улучшенный зум": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Pearl Target",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Только цель Aura": {
+          "enabled": false,
+          "key": -1
+        },
+        "Задержка броска": 200.0
+      }
+    },
+    {
+      "name": "Keep Sprint",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "AutoSwap",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Рука": {
+          "enabled": false,
+          "key": -1
+        },
+        "Свап": 0,
+        "Свапать с": {
+          "currentMode": "Щит",
+          "modeKeys": {
+            "Щит": -1,
+            "Тотем": -1,
+            "Шар": -1,
+            "Геплы": -1
+          }
+        },
+        "Свапать на": {
+          "currentMode": "Шлем",
+          "modeKeys": {
+            "Шар": -1,
+            "Шлем": -1
+          }
+        },
+        "Голова": {
+          "enabled": false,
+          "key": -1
+        },
+        "Свапать c": {
+          "currentMode": "Шлем",
+          "modeKeys": {
+            "Шар": -1,
+            "Шлем": -1
+          }
+        },
+        "Отображать свап предмов": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "No Entity Trace",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Anti Bot",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Обход": {
+          "currentMode": "ReallyWorld",
+          "modeKeys": {
+            "Matrix": -1,
+            "ReallyWorld": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Crystal Optimizer",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Projectile Helper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Тип": {
+          "Лук": {
+            "enabled": true,
+            "key": -1
+          },
+          "Трезубец": {
+            "enabled": true,
+            "key": -1
+          },
+          "Арбалет": {
+            "enabled": true,
+            "key": -1
+          }
+        },
+        "Предикт": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цели": {
+          "Игроки": {
+            "enabled": true,
+            "key": -1
+          },
+          "Друзья": {
+            "enabled": false,
+            "key": -1
+          },
+          "Мобы": {
+            "enabled": true,
+            "key": -1
+          },
+          "Животные": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Сквозь стены": {
+          "enabled": false,
+          "key": -1
+        },
+        "Дальность прицела": 30.0,
+        "Угол наведения": 90.0
+      }
+    },
+    {
+      "name": "Auto Totem",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Здоровье": 10.0,
+        "Здоровье на Elytra": 10.0,
+        "Возвращать предмет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Сохранять зачарованный": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не брать если шар": {
+          "enabled": false,
+          "key": -1
+        },
+        "Задержка свапа": {
+          "enabled": false,
+          "key": -1
+        },
+        "Учитывать": {
+          "Поглощение": {
+            "enabled": false,
+            "key": -1
+          },
+          "Обсидиан": {
+            "enabled": false,
+            "key": -1
+          },
+          "Кристалл": {
+            "enabled": false,
+            "key": -1
+          },
+          "Якорь": {
+            "enabled": false,
+            "key": -1
+          },
+          "Падение": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Радиус от обсидиона": 16.0,
+        "Радиус от кристалла": 16.0,
+        "Радиус от якоря": 16.0,
+        "Дистанция падения": 16.0
+      }
+    },
+    {
+      "name": "Hit Boxes",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Размер": 0.2
+      }
+    },
+    {
+      "name": "Velocity",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Legit",
+          "modeKeys": {
+            "Обычный": -1,
+            "Legit": -1
+          }
+        },
+        "Счётчик ударов": {
+          "enabled": true,
+          "key": -1
+        },
+        "До счётчика": 1.0,
+        "После счётчика": 1.0,
+        "Только в незеритовой броне": {
+          "enabled": false,
+          "key": -1
+        },
+        "Логи": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "WebTrap",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Бинд установки": 86
+      }
+    },
+    {
+      "name": "Auto Explosion",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Не взрывать себя": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не взрывать предметы": {
+          "enabled": false,
+          "key": -1
+        },
+        "Бинд обсидиана": {
+          "enabled": false,
+          "key": -1
+        },
+        "Клавиша обсидиана": 71,
+        "Держать кристалл": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "No Friend Damage",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Fast Bow",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Задержка": 2.0
+      }
+    },
+    {
+      "name": "Packet Criticals",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "ReallyWorld",
+          "modeKeys": {
+            "ReallyWorld": -1,
+            "Grim 1.17+": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Auto GApple",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Здоровье": 15.0,
+        "Золотые сердца": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "No Slow",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Mode": {
+          "currentMode": "Matrix",
+          "modeKeys": {
+            "Matrix": -1,
+            "Grim Ticks": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Auto Sprint",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "ElytraBooster",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Стандартный",
+          "modeKeys": {
+            "ReallyWorld": -1,
+            "Стандартный": -1,
+            "Bravo": -1
+          }
+        },
+        "Скорость по шагам": {
+          "enabled": false,
+          "key": -1
+        },
+        "Скорость XZ": 1.65,
+        "Скорость Y": 1.59,
+        "XZ 0-5": 1.6,
+        "XZ 5-10": 1.62,
+        "XZ 10-15": 1.65,
+        "XZ 15-20": 1.68,
+        "XZ 20-25": 1.74,
+        "XZ 25-30": 1.8,
+        "XZ 30-35": 1.8,
+        "XZ 35-40": 1.8,
+        "Y 0-5": 1.59,
+        "Y 5-10": 1.6,
+        "Y 10-15": 1.61,
+        "Y 15-20": 1.62,
+        "Y 20-25": 1.68,
+        "Y 25-30": 1.74,
+        "Y 30-35": 1.95,
+        "Y 35-40": 2.0
+      }
+    },
+    {
+      "name": "Grim Glide",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "GuiMove",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Обход": {
+          "currentMode": "Matrix",
+          "modeKeys": {
+            "Matrix": -1,
+            "Grim": -1
+          }
+        },
+        "Синхронизировать": {
+          "enabled": false,
+          "key": -1
+        },
+        "Обход кликов": {
+          "enabled": false,
+          "key": -1
+        },
+        "Обход свапов": {
+          "enabled": false,
+          "key": -1
+        },
+        "Обход использования": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "AirStack",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Свапать элитру": {
+          "enabled": false,
+          "key": -1
+        },
+        "Обход": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Elytra Motion",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Дистанция работы": 3.0,
+        "Auto Firework": {
+          "enabled": false,
+          "key": -1
+        },
+        "Matrix Bypass": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Anti Target",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Градус": 35.0,
+        "Скорость": 1.9
+      }
+    },
+    {
+      "name": "No Clip",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Кол-во пакетов": 1.0
+      }
+    },
+    {
+      "name": "Timer",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Скорость": 1.0
+      }
+    },
+    {
+      "name": "Dragon Fly",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Скорость по XZ": 1.0,
+        "Скорость по Y": 1.0
+      }
+    },
+    {
+      "name": "Elytra Jump",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "High Jump",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Speed",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Collision",
+          "modeKeys": {
+            "Matrix": -1,
+            "Collision": -1,
+            "Elytra": -1
+          }
+        },
+        "Скорость Matrix": 0.36,
+        "Скорость Collision": 1.6,
+        "Авто прыжок": {
+          "enabled": false,
+          "key": -1
+        },
+        "Задержка свапа": 1.0
+      }
+    },
+    {
+      "name": "Water Speed",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Matrix",
+          "modeKeys": {
+            "Matrix": -1,
+            "Grim": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "NoWeb",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Grim",
+          "modeKeys": {
+            "Matrix": -1,
+            "Grim": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Jesus",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Elytra Helper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Default",
+          "modeKeys": {
+            "Legit": -1,
+            "Default": -1
+          }
+        },
+        "Замена элитр": -1,
+        "Использовать фейерверк": -1,
+        "Быстрый старт": {
+          "enabled": false,
+          "key": -1
+        },
+        "Авто взлет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Авто фейерверк": {
+          "enabled": false,
+          "key": -1
+        },
+        "Задержка использования (мс)": 500.0,
+        "Задержка свапа": 100.0,
+        "Тики перед свапом": 2.0
+      }
+    },
+    {
+      "name": "No Delay",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Убрать": {
+          "Задержка прыжка": {
+            "enabled": false,
+            "key": -1
+          },
+          "Задержка установки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Задержка удара": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "No Push",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Выбор": {
+          "Игроки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Блоки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Вода": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Auto Tool",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Free Cam",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Скорость по XZ": 1.0,
+        "Скорость по Y": 1.0
+      }
+    },
+    {
+      "name": "Click Pearl",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Кнопка Броска": -1,
+        "Возращать": {
+          "enabled": false,
+          "key": -1
+        },
+        "Режим": {
+          "currentMode": "Default",
+          "modeKeys": {
+            "Legit": -1,
+            "Default": -1
+          }
+        },
+        "Задержка свапа": 100.0,
+        "Тики перед броском": 2.0,
+        "Тики перед возвратом": 2.0
+      }
+    },
+    {
+      "name": "Click Friend",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Кнопка добавления": -1
+      }
+    },
+    {
+      "name": "Auto Respawn",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Blink",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Визуал": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Auto Accept",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Только друзей": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Item Swap Fix",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "No Server Rotation",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Tape Mouse",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Кнопка мыши": {
+          "currentMode": "Левая",
+          "modeKeys": {
+            "Левая": -1,
+            "Правая": -1
+          }
+        },
+        "Задержка": 500.0
+      }
+    },
+    {
+      "name": "HitSound",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Звук": {
+          "currentMode": "bell",
+          "modeKeys": {
+            "pop": -1,
+            "rust": -1,
+            "pew": -1,
+            "pay": -1,
+            "toon": -1,
+            "bell": -1,
+            "good": -1,
+            "toy": -1
+          }
+        },
+        "Громкость": 35.0
+      }
+    },
+    {
+      "name": "TotemSounds",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Звук": {
+          "currentMode": "good",
+          "modeKeys": {
+            "vk": -1,
+            "pay": -1,
+            "net": -1,
+            "good": -1,
+            "litvin": -1,
+            "swin": -1
+          }
+        },
+        "Громкость": 35.0
+      }
+    },
+    {
+      "name": "AutoDuel",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Кит": {
+          "Щит": {
+            "enabled": false,
+            "key": -1
+          },
+          "Шипы 3": {
+            "enabled": false,
+            "key": -1
+          },
+          "Лук": {
+            "enabled": false,
+            "key": -1
+          },
+          "Тотемы": {
+            "enabled": false,
+            "key": -1
+          },
+          "Исцеление": {
+            "enabled": false,
+            "key": -1
+          },
+          "Шары": {
+            "enabled": false,
+            "key": -1
+          },
+          "Классик": {
+            "enabled": false,
+            "key": -1
+          },
+          "Читерский рай": {
+            "enabled": false,
+            "key": -1
+          },
+          "Незерка": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "AutoArmor",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Задержка": 100.0,
+        "Не свапать шлем": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не свапать нагрудник": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не свапать элитры": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не свапать поножи": {
+          "enabled": false,
+          "key": -1
+        },
+        "Не свапать ботинки": {
+          "enabled": false,
+          "key": -1
+        },
+        "Работать в движении": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "FastEXP",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "AutoPilot",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Наводится на": {
+          "Шар": {
+            "enabled": true,
+            "key": -1
+          },
+          "Элитра": {
+            "enabled": true,
+            "key": -1
+          },
+          "Осколок": {
+            "enabled": true,
+            "key": -1
+          },
+          "Острота VI": {
+            "enabled": false,
+            "key": -1
+          },
+          "Анти полёт": {
+            "enabled": false,
+            "key": -1
+          },
+          "Аура": {
+            "enabled": true,
+            "key": -1
+          }
+        },
+        "Искл ауру падение": {
+          "enabled": true,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Auto Eat",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Fast Break",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Ускорение": 0.7
+      }
+    },
+    {
+      "name": "Auto Potion",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Сила": {
+          "enabled": false,
+          "key": -1
+        },
+        "Скорость": {
+          "enabled": false,
+          "key": -1
+        },
+        "Огнестойкость": {
+          "enabled": false,
+          "key": -1
+        },
+        "Авто выключение": {
+          "enabled": false,
+          "key": -1
+        },
+        "Только в PVP": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "FakePlayer",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Interface",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "UIElements": {
+          "Watermark": {},
+          "Keybinds": {
+            "Скрывать если пусто": {
+              "enabled": true,
+              "key": -1
+            }
+          },
+          "Info": {},
+          "Totem": {},
+          "Armor": {},
+          "Potions": {},
+          "StaffList": {
+            "Полный размер": {
+              "enabled": false,
+              "key": -1
+            },
+            "Показывать префикс": {
+              "enabled": true,
+              "key": -1
+            },
+            "Показывать статус": {
+              "enabled": true,
+              "key": -1
+            },
+            "Игнорировать онлайн staff": {
+              "enabled": false,
+              "key": -1
+            },
+            "Показывать скрытых": {
+              "enabled": true,
+              "key": -1
+            },
+            "Авто добавление": {
+              "enabled": false,
+              "key": -1
+            },
+            "Скрывать если пусто": {
+              "enabled": true,
+              "key": -1
+            },
+            "Минимальный правый отступ": {
+              "enabled": false,
+              "key": -1
+            }
+          },
+          "Target": {
+            "TargetHud": {
+              "currentMode": "основной",
+              "modeKeys": {
+                "основной": -1,
+                "круглый": -1,
+                "новый": -1
+              }
+            },
+            "Kawase Blur": {
+              "enabled": false,
+              "key": -1
+            },
+            "Blur Offset": 2.0,
+            "Blur Steps": 3.0
+          },
+          "TargetHUD": {},
+          "Target3": {}
+        },
+        "Блюр": {
+          "enabled": true,
+          "key": -1
+        },
+        "Уведомления": {
+          "enabled": true,
+          "key": -1
+        },
+        "Анимации": {
+          "enabled": true,
+          "key": -1
+        },
+        "UI Elements": {
+          "Target": {
+            "enabled": true,
+            "key": -1
+          },
+          "Watermark": {
+            "enabled": true,
+            "key": -1
+          },
+          "Keybinds": {
+            "enabled": true,
+            "key": -1
+          },
+          "Info": {
+            "enabled": true,
+            "key": -1
+          },
+          "Totem": {
+            "enabled": true,
+            "key": -1
+          },
+          "Armor": {
+            "enabled": true,
+            "key": -1
+          },
+          "Potions": {
+            "enabled": true,
+            "key": -1
+          },
+          "StaffList": {
+            "enabled": true,
+            "key": -1
+          }
+        },
+        "TargetHud": {
+          "currentMode": "основной",
+          "modeKeys": {
+            "основной": -1,
+            "круглый": -1,
+            "новый": -1
+          }
+        },
+        "Цвет клиента": -1
+      }
+    },
+    {
+      "name": "ClickGUI",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Снег": {
+          "enabled": true,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Swing Animations",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Smooth Translate",
+          "modeKeys": {
+            "Smooth Old": -1,
+            "Big": -1,
+            "Fap": -1,
+            "Smooth Translate": -1,
+            "Smooth": -1,
+            "Swingless": -1,
+            "Jump Translate": -1,
+            "Default": -1,
+            "Snap": -1,
+            "360": -1,
+            "Smooth Back": -1
+          }
+        },
+        "Плавность анимации": 5.0,
+        "Сила анимации": 70.0,
+        "Угол поворота": 40.0,
+        "Скорость вращения": 1.0
+      }
+    },
+    {
+      "name": "View Model",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "RightX": 0.0,
+        "RightY": 0.0,
+        "RightZ": 0.0,
+        "LeftX": 0.0,
+        "LeftY": 0.0,
+        "LeftZ": 0.0
+      }
+    },
+    {
+      "name": "Aspect Ratio",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Значение": 1.0
+      }
+    },
+    {
+      "name": "Custom Models",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Выбор модели": {
+          "currentMode": "Rabbit",
+          "modeKeys": {
+            "Demon": -1,
+            "Rabbit": -1,
+            "Freddy Bear": -1
+          }
+        },
+        "На друзей": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Chunk Animator",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Время": 800.0,
+        "Modes": {
+          "currentMode": "Linear",
+          "modeKeys": {
+            "Quad": -1,
+            "Expo": -1,
+            "Cube": -1,
+            "Quarta": -1,
+            "Linear": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Item Physics",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "No Render",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Убрать": {
+          "Тряска при ударе": {
+            "enabled": false,
+            "key": -1
+          },
+          "Интерполяцию руки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Огонь": {
+            "enabled": false,
+            "key": -1
+          },
+          "Анимацию тотема": {
+            "enabled": false,
+            "key": -1
+          },
+          "Таблицу": {
+            "enabled": false,
+            "key": -1
+          },
+          "Линию босса": {
+            "enabled": false,
+            "key": -1
+          },
+          "Частицы": {
+            "enabled": false,
+            "key": -1
+          },
+          "Тайтлы": {
+            "enabled": false,
+            "key": -1
+          },
+          "Плохие эффекты": {
+            "enabled": false,
+            "key": -1
+          },
+          "Ограничение просмотра": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "NameTags",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Элементы": {
+          "Эффекты зелий": {
+            "enabled": false,
+            "key": -1
+          },
+          "Зачарования": {
+            "enabled": false,
+            "key": -1
+          },
+          "Броня": {
+            "enabled": false,
+            "key": -1
+          },
+          "Никнейм": {
+            "enabled": false,
+            "key": -1
+          },
+          "Вторая Рука": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Только Custom": {
+          "enabled": true,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "See Invisibles",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Target ESP",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Кольцо",
+          "modeKeys": {
+            "Кристаллы": -1,
+            "Призраки": -1,
+            "Кольцо": -1,
+            "Квадрат": -1
+          }
+        },
+        "Свой Цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -1,
+        "Размер": 0.1,
+        "Количество призраков": 3.0,
+        "Скорость": 5.0,
+        "Расстояние": 0.3,
+        "Количество": 3.0,
+        "Вид Квадрата": {
+          "currentMode": "marker1",
+          "modeKeys": {
+            "marker1": -1,
+            "marker2": -1
+          }
+        },
+        "Вид Призрака": {
+          "currentMode": "призрака",
+          "modeKeys": {
+            "души": -1,
+            "призраки-новые": -1,
+            "призрака": -1
+          }
+        },
+        "Уменьшение при ударе": {
+          "enabled": true,
+          "key": -1
+        },
+        "Покраснение при ударе": {
+          "enabled": true,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "ChinaHat",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Количество призраков": 16.0,
+        "Радиус": 1.5,
+        "Скорость": 47.0,
+        "Высота": 0.95,
+        "Размер призраков": 0.8,
+        "Радуга": {
+          "enabled": false,
+          "key": -1
+        },
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -16747777,
+        "От первого лица": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "FullBright",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Gamma",
+          "modeKeys": {
+            "Gamma": -1,
+            "Potion": -1
+          }
+        },
+        "Динамический": {
+          "enabled": false,
+          "key": -1
+        },
+        "Динамическая яркость": 1.0,
+        "Яркость": 2.5
+      }
+    },
+    {
+      "name": "Trajectory",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Отображать": {
+          "Лук": {
+            "enabled": false,
+            "key": -1
+          },
+          "Снежок": {
+            "enabled": false,
+            "key": -1
+          },
+          "Яйцо": {
+            "enabled": false,
+            "key": -1
+          },
+          "Жемчуг": {
+            "enabled": false,
+            "key": -1
+          },
+          "Зелье": {
+            "enabled": false,
+            "key": -1
+          },
+          "Удочка": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Количество точек": 320.0,
+        "Толщина": 1.2,
+        "Затухание": 0.85,
+        "Отмечать конец": {
+          "enabled": false,
+          "key": -1
+        },
+        "Только в руках": {
+          "enabled": false,
+          "key": -1
+        },
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -1
+      }
+    },
+    {
+      "name": "Projectiles",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Предсказывать для": {
+          "Эндер Жемчуг": {
+            "enabled": true,
+            "key": -1
+          },
+          "Стрела": {
+            "enabled": true,
+            "key": -1
+          },
+          "Предметы": {
+            "enabled": true,
+            "key": -1
+          },
+          "Трезубец": {
+            "enabled": true,
+            "key": -1
+          }
+        },
+        "Свой цвет": {
+          "enabled": true,
+          "key": -1
+        },
+        "Цвет": -703928
+      }
+    },
+    {
+      "name": "Ambience",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Время": {
+          "currentMode": "Не менять",
+          "modeKeys": {
+            "Ночь": -1,
+            "День": -1,
+            "Вечер": -1,
+            "Заход": -1,
+            "Время из жизни": -1,
+            "Не менять": -1,
+            "Утро": -1,
+            "Рассвет": -1
+          }
+        },
+        "Туман": {
+          "currentMode": "Ничего не делать",
+          "modeKeys": {
+            "Очистить": -1,
+            "Переопределить": -1,
+            "Ничего не делать": -1
+          }
+        },
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет тумана": -8358943,
+        "Начало тумана": 0.5,
+        "Конец тумана": 1.0
+      }
+    },
+    {
+      "name": "ItemEsp",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Particles",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": {
+          "currentMode": "Звездочки",
+          "modeKeys": {
+            "Звездочки": -1,
+            "Ромб": -1,
+            "Бубенцы": -1,
+            "Сердечки": -1
+          }
+        },
+        "Добавлять при": {
+          "Бездействии": {
+            "enabled": false,
+            "key": -1
+          },
+          "Беге": {
+            "enabled": false,
+            "key": -1
+          },
+          "Ударе": {
+            "enabled": false,
+            "key": -1
+          },
+          "Падении перла": {
+            "enabled": false,
+            "key": -1
+          },
+          "Падении трезубца": {
+            "enabled": false,
+            "key": -1
+          },
+          "Падении стрелы": {
+            "enabled": false,
+            "key": -1
+          },
+          "Сносе тотема": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Количество": 10.0,
+        "Свечение": {
+          "enabled": false,
+          "key": -1
+        },
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -1
+      }
+    },
+    {
+      "name": "Arrows",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -16747777
+      }
+    },
+    {
+      "name": "Jump Circle",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Радиус": 1.0,
+        "Скорость": 1.0,
+        "Скорость затухания": 1.0,
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -16747777
+      }
+    },
+    {
+      "name": "FireworkEsp",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Время Жизни": 50.0
+      }
+    },
+    {
+      "name": "PotionAlert",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Время до окончания (сек)": 10.0,
+        "Онли на 3-й уровень": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Block Overlay",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Заливка": {
+          "enabled": true,
+          "key": -1
+        },
+        "Обводка": {
+          "enabled": true,
+          "key": -1
+        },
+        "Только грань": {
+          "enabled": false,
+          "key": -1
+        },
+        "Адаптация к состоянию": {
+          "enabled": true,
+          "key": -1
+        },
+        "Прозрачность заливки": 0.5,
+        "Толщина обводки": 1.0,
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -16747777
+      }
+    },
+    {
+      "name": "3D Box",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Заливка": {
+          "enabled": true,
+          "key": -1
+        },
+        "Обводка": {
+          "enabled": true,
+          "key": -1
+        },
+        "Прозрачность заливки": 0.5,
+        "Толщина обводки": 1.0,
+        "Адаптация к состоянию": {
+          "enabled": true,
+          "key": -1
+        },
+        "Свой цвет": {
+          "enabled": false,
+          "key": -1
+        },
+        "Цвет": -16747777
+      }
+    },
+    {
+      "name": "ShulkerPreview",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Отображать в мире": {
+          "enabled": true,
+          "key": -1
+        },
+        "Дистанция": 10.0
+      }
+    },
+    {
+      "name": "Santa Hat",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Crosshair",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Красный при наведение": {
+          "enabled": true,
+          "key": -1
+        },
+        "Размер": 2.0
+      }
+    },
+    {
+      "name": "Item Scroller",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Задержка": 50.0
+      }
+    },
+    {
+      "name": "Leave Tracker",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Проверять дистанцию": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Scoreboard Health",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Client Sounds",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Модуль": {
+          "currentMode": "Нет",
+          "modeKeys": {
+            "Handoff": -1,
+            "Нет": -1,
+            "Antic": -1,
+            "Milestone": -1,
+            "Note": -1,
+            "Rebound": -1,
+            "Cheers": -1,
+            "Droplet": -1,
+            "Chord": -1
+          }
+        },
+        "Уведомление": {
+          "currentMode": "Нет",
+          "modeKeys": {
+            "Handoff": -1,
+            "Нет": -1,
+            "Antic": -1,
+            "Milestone": -1,
+            "Note": -1,
+            "Rebound": -1,
+            "Cheers": -1,
+            "Droplet": -1,
+            "Chord": -1
+          }
+        },
+        "Громкость": 50.0
+      }
+    },
+    {
+      "name": "Auto Contract",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Grief": 5.0,
+        "Delay": 6.0,
+        "Auto Gps": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Name Protect",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Скрывать друзей": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "RWHelper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Опции": {
+          "Закрывать меню": {
+            "enabled": false,
+            "key": -1
+          },
+          "Фильтр чата": {
+            "enabled": false,
+            "key": -1
+          }
+        },
+        "Бинд свитка опыта": -1,
+        "Бинд антиполета": -1
+      }
+    },
+    {
+      "name": "Death Coordinates",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "LonyHelper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Перышко": -1,
+        "Ливалка": -1,
+        "Трапка": -1,
+        "Ливалка с платформой": -1,
+        "Возвращать": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Voice Chat",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Говорить": -1,
+        "Меню": -1,
+        "Отключить": -1
+      }
+    },
+    {
+      "name": "No Interact",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Только с Aura": {
+          "enabled": false,
+          "key": -1
+        },
+        "Все блоки": {
+          "enabled": false,
+          "key": -1
+        },
+        "Объекты": {
+          "Стойки для брони": {
+            "enabled": false,
+            "key": -1
+          },
+          "Сундуки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Двери": {
+            "enabled": false,
+            "key": -1
+          },
+          "Кнопки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Воронки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Раздатчики": {
+            "enabled": false,
+            "key": -1
+          },
+          "Нотные блоки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Верстаки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Люки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Печки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Калитки": {
+            "enabled": false,
+            "key": -1
+          },
+          "Наковальни": {
+            "enabled": false,
+            "key": -1
+          },
+          "Рычаги": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Tps Sync",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Тип": {
+          "Удары": {
+            "enabled": false,
+            "key": -1
+          }
+        }
+      }
+    },
+    {
+      "name": "Totem Pop Counter",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "RP Spoofer",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Xray",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Радиус": 32.0,
+        "Плотность": 1.0,
+        "Уголь": {
+          "enabled": true,
+          "key": -1
+        },
+        "Железо": {
+          "enabled": true,
+          "key": -1
+        },
+        "Золото": {
+          "enabled": false,
+          "key": -1
+        },
+        "Алмазы": {
+          "enabled": false,
+          "key": -1
+        },
+        "Изумруды": {
+          "enabled": false,
+          "key": -1
+        },
+        "Редстоун": {
+          "enabled": true,
+          "key": -1
+        },
+        "Лазурит": {
+          "enabled": true,
+          "key": -1
+        },
+        "Обломки": {
+          "enabled": false,
+          "key": -1
+        },
+        "Кварц": {
+          "enabled": false,
+          "key": -1
+        }
+      }
+    },
+    {
+      "name": "Server Joiner",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим захода": {
+          "currentMode": "Гриф",
+          "modeKeys": {
+            "Гриф": -1,
+            "Анар-Хард": -1,
+            "WellMine": -1
+          }
+        },
+        "Номер грифа": 1.0,
+        "Номер грифа WellMine": 1.0
+      }
+    }
+  ],
+  "Draggables": {
+    "draggables": [
+      {
+        "x": 8.0,
+        "y": 200.0,
+        "name": "Potions"
+      },
+      {
+        "x": 8.0,
+        "y": 28.0,
+        "name": "Totem"
+      },
+      {
+        "x": 429.5,
+        "y": 367.0,
+        "name": "Target"
+      },
+      {
+        "x": 100.0,
+        "y": 100.0,
+        "name": "TargetHUD"
+      },
+      {
+        "x": 6.0,
+        "y": 44.0,
+        "name": "Armor"
+      },
+      {
+        "x": 503.0,
+        "y": 76.0,
+        "name": "Keybinds"
+      },
+      {
+        "x": 617.0,
+        "y": 50.0,
+        "name": "StaffList"
+      },
+      {
+        "x": 500.0,
+        "y": 100.0,
+        "name": "Target3"
+      },
+      {
+        "x": 8.0,
+        "y": 200.0,
+        "name": "Info"
+      },
+      {
+        "x": 101.0,
+        "y": 78.0,
+        "name": "Watermark"
+      }
+    ]
+  },
+  "Friends": {},
+  "Targets": {},
+  "Macros": {
+    "Macros": []
+  },
+  "Staffs": {
+    "staffs": []
+  }
+}
